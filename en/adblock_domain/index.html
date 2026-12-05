@@ -52,7 +52,7 @@
   </ul>
   <p>The enhanced hosts files &quot;hosts&quot; and &quot;default.hosts&quot; take effect with the setting option &quot;use hosts&quot;.</p>
 <h4 id="hosts">hosts</h4>
-<p>The <span  style="color:red">enhanced</span> file <a href="file:///data/data/info.torapp.uweb/files/hosts">&quot;hosts&quot;</a> defines IP addresses/attributes for domains. Each line has the following format:<br>
+<p>The <span  style="color:red">enhanced</span> file <a href="i:6rfiles:file://:files:hosts">&quot;hosts&quot;</a> defines IP addresses/attributes for domains. Each line has the following format:<br>
 [[IP address][attributes]][single space][domain name]</p>
 <p>where &quot;[[IP address][attributes]]&quot; could be:</p>
 <ul>
@@ -86,14 +86,14 @@ Access-Control-Allow-Origin;https://www.bing.com;Access-Control-Allow-Credential
 </li>
 </ul>
 <h4 id="defaulthosts">default.hosts</h4>
-<p><a href="file:///data/data/info.torapp.uweb/files/default.hosts">&quot;default.hosts&quot;</a> blocks whole domain trees including all descendant domains. The domains in the hosts file must be 2 or 3 segment domains, such as &quot;yahoo.com&quot; and &quot;finance.yahoo.com&quot;. If the length of the last 2 segments is less than 7, such as &quot;com.pl&quot;, then it is treated as one segment, so domains like &quot;xxx.xxx.com.pl&quot; are also valid in the hosts file.</p>
+<p><a href="i:6rfiles:file://:files:default.hosts">&quot;default.hosts&quot;</a> blocks whole domain trees including all descendant domains. The domains in the hosts file must be 2 or 3 segment domains, such as &quot;yahoo.com&quot; and &quot;finance.yahoo.com&quot;. If the length of the last 2 segments is less than 7, such as &quot;com.pl&quot;, then it is treated as one segment, so domains like &quot;xxx.xxx.com.pl&quot; are also valid in the hosts file.</p>
 <p>Each line of the hosts file has the following format:<br>
 [rootDomain][space][regex for domain prefix before rootDomain][space][regex for the whole url without &quot;http(s)://&quot;]<br>
 The first part [rootDomain] is required and the others are optional. regex is java-grammar regular expression. If the second regex is used, it is recommended to merge the first regex to the second one for performance.</p>
 
 </div>
-<p>Last Modified: 2 April 2024<br>
-update bingAI/js/optionsSets.js<br>
+<p>Last Modified: 5 December 2026<br>
+use i:6r instead of fixed file:// urls<br>
 <pre></pre>
 </p>
 
