@@ -31,7 +31,7 @@ Custom paper size PDF export and long vector screenshot, TTS, text reflow, resou
 - Resizable floating video support.
 
 #### Screenshots
-![](https://i.postimg.cc/rsL9G5N1/home1.png)
+![](https://i.postimg.cc/BQXMcdMT/homee.png)
 ![](https://i.postimg.cc/9QxJ3Rc2/globalcss.png)
 ![](https://i.postimg.cc/VksDHBQ4/globaljs.png)
 ![](https://i.postimg.cc/HLV3TYLy/longclick.png)

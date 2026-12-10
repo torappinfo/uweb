@@ -1,8 +1,8 @@
 ---
 title: 搜索引擎搜索查询URL汇总
-date: 2024-12-02
+date: 2026-11-20
 log: |
-  24.02.26 添加网盘搜索引擎
+  26.11.20 update AI engines
 ---
 [超微浏览器](../index.html#)下点击搜索引擎配置链接(或将配置文本添加到home5.search)中可自动添加到主屏。[ebrowser](../../en/ebrowserreadme/index.html#)下点击后可选择取消，此时地址栏会显示添加搜索引擎的i:内部链接，将其中引擎名改短（比如两个字母）作为快捷输入然后发送执行内部链接即可。
 
@@ -16,13 +16,15 @@ log: |
 
 <a href="i:00kimi2:https://kimi.moonshot.cn/_prefill_chat?force_search=true&send_immediately=false&prefill_prompt=">kimi2:https://kimi.moonshot.cn/_prefill_chat?force_search=true&send_immediately=false&prefill_prompt=</a>
 
-<a href="i:00百度ai:https://chat.baidu.com/search?word=">百度ai:https://chat.baidu.com/search?word=</a>
-
 <a href="i:00qqAI:https://so.qq.com/iaimode/search?query=">qqAI:https://so.qq.com/iaimode/search?query=</a>
 
 <a href="i:00直答:https://zhida.zhihu.com/search?q=">直答:https://zhida.zhihu.com/search?q=</a>
 
+<a href="i:00文心:https://wenxin.baidu.com/search?word=">文心:https://wenxin.baidu.com/search?word=</a>
+
 <a href="i:00纳米:https://n.cn/search/?src=ec_vivo_1002&q=">纳米:https://n.cn/search/?src=ec_vivo_1002&q=</a>
+
+<a href="i:00智谱:https://zchat.z.ai/?q=">智谱:https://zchat.z.ai/?q=</a>
 
 <a href="i:00deepseek:i:0/js/uwebset.js:https://chat.deepseek.com#uweb=%s">deepseek:i:0/js/uwebset.js:https://chat.deepseek.com#uweb=%s</a>
 
@@ -42,8 +44,6 @@ log: |
 
 <a href="i:00博查:i:0/js/uwebset.js:https://bochaai.com/#uweb=%s">博查:i:0/js/uwebset.js:https://bochaai.com/#uweb=%s</a>
 
-<a href="i:00文心:i:0/js/uwebset.js:https://wenxin.baidu.com/?enter_type=yiyan_site#uweb=%s%250D">文心:i:0/js/uwebset.js:https://wenxin.baidu.com/?enter_type=yiyan_site#uweb=%s%250D</a>
-
 <a href="i:00当贝:i:0/js/uwebset.js:https://ai.dangbei.com/chat#eeuweb=%s%250D">当贝:i:0/js/uwebset.js:https://ai.dangbei.com/chat#eeuweb=%s%250D</a>
 
 <a href="i:00当贝s:i:0/js/uwebset.js#0:https://ai.dangbei.com/search#eeuweb=%s%250D">当贝s:i:0/js/uwebset.js#0:https://ai.dangbei.com/search#eeuweb=%s%250D</a>
@@ -62,7 +62,9 @@ log: |
 
 <a href="i:00硅基流动:i:0/js/uwebset.js:https://cloud.siliconflow.cn/playground/chat?uweb=%s%250D">硅基流动:i:0/js/uwebset.js:https://cloud.siliconflow.cn/playground/chat?uweb=%s%250D</a>
 
-<a href="i:00小艺:i:0/js/uwebset.js:https://xiaoyi.huawei.com/chat#uweb=%s">小艺:i:0/js/uwebset.js:https://xiaoyi.huawei.com/chat#uweb=%s</a>
+<a href="i:00小艺:https://xiaoyi.huawei.com/chat/?q=">小艺:https://xiaoyi.huawei.com/chat/?q=</a>
+
+<a href="i:00小艺:i:0/js/uwebset.js:https://xiaoyi.huawei.com/chat#uweb=%s%250D">小艺:i:0/js/uwebset.js:https://xiaoyi.huawei.com/chat#uweb=%s%250D</a>
 
 <a href="i:00智慧岛:i:0/js/uwebset.js:https://chat.lify.vip/chat#uweb=%s">智慧岛:i:0/js/uwebset.js:https://chat.lify.vip/chat#uweb=%s</a>
 
@@ -151,11 +153,9 @@ log: |
 
 <a href="i:00百度:https://www.baidu.com/s?wd=">百度:https://www.baidu.com/s?wd=</a>
 
-<a href="i:00大同:https://datong.info/ui/search.html?q=">大同:https://datong.info/ui/search.html?q=</a>
-
 <a href="i:00xseari:https://www.xseari.com/search/?q=">xseari:https://www.xseari.com/search/?q=</a>
 
-<a href="i:00frogfind:http://frogfind.com/?q=">frogfind:http://frogfind.com/?q=</a>
+<a href="i:00frogfind:i:0mHUser-Agent;mozilla/4.0:http://frogfind.com/?q=%s">frogfind:i:0mHUser-Agent;mozilla/4.0:http://frogfind.com/?q=%s</a>
 
 <a href="i:00presearch:https://presearch.com/search?q=">presearch:https://presearch.com/search?q=</a>
 
@@ -163,11 +163,11 @@ log: |
 
 <a href="i:00元宝搜:https://so.qq.com/isearch?query=">元宝搜:https://so.qq.com/isearch?query=</a>
 
+<a href="i:00搜狗:https://sogou.com/web?query=">搜狗:https://sogou.com/web?query=</a>
+
 <a href="i:00神马:http://m.sm.cn/s?q=">神马:http://m.sm.cn/s?q=</a>
 
 <a href="i:00夸克:https://quark.sm.cn/s?q=">夸克:https://quark.sm.cn/s?q=</a>
-
-<a href="i:00搜狗:https://m.sogou.com/web?query=">搜狗:https://m.sogou.com/web?query=</a>
 
 <a href="i:00ecosia:https://www.ecosia.org/search?q=">ecosia:https://www.ecosia.org/search?q=</a>
 

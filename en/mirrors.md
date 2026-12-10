@@ -41,15 +41,12 @@
 <a href="i:ch%253cmeta:%253e:https://bbs.archlinux.org/viewtopic.php?id=129973">arch</a>
 <a href="i:ch%253cmeta:%253e:https://www.cnblogs.com/uweb/p/19186230">cnblogs</a>
 <a href="i:ch%253cmeta:%253e:https://registry.npmmirror.com/ebrowser/latest">npm</a>
-<a href="i:0UA1:i:ch%253cmeta:%253e:https://www.douban.com/group/topic/335836878/?_spm_id=Mjc5ODU0MDcy">dou</a>
 <a href="i:ch%20%253cmeta:%253e:https://www.pdawiki.com/forum/forum.php?mod=viewthread&tid=32981&_dsign=5a39f06a">pdawiki</a>
 <a href="i:ch%253cmeta:%253e:https://xycq.org.cn/forum/thread-310888-1-1.html">xycq</a>
-<a href="i:ch%253cmeta:%253e:https://bbs.wuyou.net/forum.php?mod=viewthread&tid=40124">wuyou</a>
 <a href="i:ch%26lt;:%26gt;:https://snippets.cacher.io/snippet/aee497272c19811ee919">cacher</a>
 <a href="i:ch%253cmeta:%253e:https://unpkg.com/ebrowser/README.md">unpkg</a>
 <a href="i:ch!===!:=:https://www.4d4y.com/forum/viewthread.php?tid=3403454">4d4y</a>
 <a href="i:ch!===!:=:https://tieba.baidu.com/p/9997730777">tieba</a>
-<a href="i:ch!===!:=:i:0UA1:https://zhuanlan.zhihu.com/p/1894300537995888354">zhihu</a>
 <a href="i:ch::https://git.disroot.org/torappinfo/uweb/raw/branch/master/zh/url.md">dis</a>
 <a href="i:ch!===!:=:https://p.kdocs.cn/s/WR7HHMBKACAAQ">kdocs</a>
 <a href="i:ch!===1!:==:https://sourceforge.net/p/uwebbrowser/code/ci/master/tree/zh/url.md">sf</a>
