@@ -10,7 +10,7 @@
 		
 		
 		
-			<lastBuildDate>Sat, 05 Dec 2026 09:46:57 +0800</lastBuildDate>
+			<lastBuildDate>Wed, 09 Dec 2026 20:02:53 +0800</lastBuildDate>
 		
 			<atom:link href="https://jamesfengcao.gitlab.io/uweb/en/_posts/index.xml" rel="self" type="application/rss+xml" />
 			<item>
@@ -25,7 +25,7 @@
 				<link>https://jamesfengcao.gitlab.io/uweb/en/filemanager/</link>
 				<pubDate>Fri, 05 Dec 2025 00:00:00 +0000</pubDate>
 				<guid>https://jamesfengcao.gitlab.io/uweb/en/filemanager/</guid>
-				<description>&lt;p&gt;Visiting file urls ending with &amp;quot;/&amp;quot; enters internal file manager.&lt;/p&gt;&#xA;&lt;p&gt;When the current tab is internal file manager, visiting file url for a file shows the content of the file, long pressing button &amp;quot;🕔&amp;quot; -&amp;gt; Editor loads line-based editor for the file. If the file does not exist, saving creates a new file.&lt;/p&gt;&#xA;&lt;p&gt;Running any command with address bar with the format &amp;quot;d::command line:&amp;quot; to execute &amp;quot;command line&amp;quot; in the current folder of the internal file manager. Ex:&lt;br&gt;&#xA;&amp;quot;d::touch a.txt:&amp;quot; to create a new file a.txt.&lt;br&gt;&#xA;&amp;quot;d::mkdir subdir:&amp;quot; to create a new folder names &amp;quot;subdir&amp;quot;.&lt;br&gt;&#xA;&amp;quot;d::mv old new:&amp;quot; to rename the file &amp;quot;old&amp;quot; to be &amp;quot;new&amp;quot;.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Visiting file urls ending with &amp;quot;/&amp;quot; enters internal file manager.&lt;/p&gt;&#xA;&lt;p&gt;When the current tab is internal file manager, visiting file url for a file shows the content of the file, long pressing button &amp;quot;🕔&amp;quot; -&amp;gt; Editor loads line-based editor for the file. If the file does not exist, saving creates a new file.&lt;/p&gt;&#xA;&lt;p&gt;Pressing [☁↓] on the bottom toolbar to copy/rename file/folder, use &amp;quot;=&amp;quot; as 1st char in path name to indicate rename.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Tips</title>

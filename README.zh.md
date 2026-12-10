@@ -26,7 +26,7 @@
 - 支持网站测试自动化脚本 (可用于app服务端测试)。支持crontab(闹钟、定时任务等)。
 
 #### 截屏
-![](https://i.postimg.cc/rsL9G5N1/home1.png)
+![](https://i.postimg.cc/DZS8YdDQ/home.png)
 ![](https://i.postimg.cc/9QxJ3Rc2/globalcss.png)
 ![](https://i.postimg.cc/VksDHBQ4/globaljs.png)
 ![](https://i.postimg.cc/HLV3TYLy/longclick.png)
