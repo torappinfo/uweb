@@ -2,11 +2,7 @@
 
 [sourceforge](https://sourceforge.net/projects/uwebbrowser/files/v1/)
 
-[mdict](https://cloud.freemdict.com/index.php/s/kBCzTSzX8oZSj5L)
-
 [zoho](https://workdrive.zohopublic.com.cn/folder/j0jki878abbf75c8b4689a343bef85aa5578e)
-
-[discloud](https://cloud.disroot.org/s/kGzKiSWPQB9QLaG)
 
 [![](https://stc.utdstc.com/img/mediakit/download-gio-big.png)](https://uweb-browser-for-geeks.en.uptodown.com/android "uweb")
 
@@ -17,6 +13,10 @@
 [gitea](https://gitea.com/torappinfo/uweb/releases)
 
 [gitdab](https://gitdab.com/jamesfengcao/uweb/releases)
+
+[mdict](https://cloud.freemdict.com/index.php/s/kBCzTSzX8oZSj5L)
+
+[discloud](https://cloud.disroot.org/s/kGzKiSWPQB9QLaG)
 
 [disroot](https://git.disroot.org/torappinfo/uweb/releases)
 

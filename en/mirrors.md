@@ -45,11 +45,12 @@
 <a href="i:ch%253cmeta:%253e:https://xycq.org.cn/forum/thread-310888-1-1.html">xycq</a>
 <a href="i:ch%26lt;:%26gt;:https://snippets.cacher.io/snippet/aee497272c19811ee919">cacher</a>
 <a href="i:ch%253cmeta:%253e:https://unpkg.com/ebrowser/README.md">unpkg</a>
+<a href="i:ch%3d..==:=:https://docs.qq.com/doc/DTXVrTk1pa21hdUZn">qq</a>
+<a href="i:ch%21===!:=:https://my.feishu.cn/wiki/MIH7wAcU9i1k7hkbdtJcVso4nqh">feishu</a>
 <a href="i:ch!===!:=:https://www.4d4y.com/forum/viewthread.php?tid=3403454">4d4y</a>
 <a href="i:ch!===!:=:https://tieba.baidu.com/p/9997730777">tieba</a>
 <a href="i:ch::https://git.disroot.org/torappinfo/uweb/raw/branch/master/zh/url.md">dis</a>
 <a href="i:ch!===!:=:https://p.kdocs.cn/s/WR7HHMBKACAAQ">kdocs</a>
-<a href="i:ch!===1!:==:https://sourceforge.net/p/uwebbrowser/code/ci/master/tree/zh/url.md">sf</a>
 
 #### Repositories
 [gitlab](https://gitlab.com/jamesfengcao/uweb)
