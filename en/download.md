@@ -30,6 +30,8 @@
 
 [opendrive](https://od.lk/fl/MF81MDc1Mzg1M192ejN6Sg)
 
+[cnb](https://cnb.cool/uweb-browser/uweb/-/releases)
+
 [mcbebbs](https://pan.mcbebbs.cn/s/9OYur)
 
 [baidu](https://pan.baidu.com/s/17coQj6DCHqghMMNJUyjgrA#list/path=%2Fuweb)

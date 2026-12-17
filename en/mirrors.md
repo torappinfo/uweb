@@ -1,5 +1,6 @@
 #### Mirrors (for version 1040+)
 [gitee](https://raw.giteeusercontent.com/jamesfengcao/uweb/raw/master/redirect.html#)
+[cnb](https://cnb.cool/uweb-browser/uweb/-/git/raw/master/redirect.html#)
 [gitea](https://gitea.com/torappinfo/uweb/raw/branch/master/redirect.html#)
 [tngl](https://tangled.org/@uweb.tngl.sh/uweb/raw/master/redirect.html#)
 [codefloe](https://codefloe.com/jamesfengcao/uweb/raw/master/redirect.html#)
@@ -52,6 +53,7 @@
 <a href="i:ch=..==:=:https://www.codecopy.cn/post/4lhkao">cc</a>
 <a href="i:ch!===!:=:https://www.4d4y.com/forum/viewthread.php?tid=3403454">4d4y</a>
 <a href="i:ch!===!:=:https://tieba.baidu.com/p/9997730777">tieba</a>
+<a href="i:ch!===!:=:i:0UA1:https://zhuanlan.zhihu.com/p/1894300537995888354">zhihu</a>
 <a href="i:ch::https://git.disroot.org/torappinfo/uweb/raw/branch/master/zh/url.md">dis</a>
 <a href="i:ch!===!:=:https://p.kdocs.cn/s/WR7HHMBKACAAQ">kdocs</a>
 
