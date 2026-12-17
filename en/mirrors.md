@@ -1,4 +1,3 @@
-<style>a+br{display:none;}</style>
 #### Mirrors (for version 1040+)
 [gitee](https://raw.giteeusercontent.com/jamesfengcao/uweb/raw/master/redirect.html#)
 [gitea](https://gitea.com/torappinfo/uweb/raw/branch/master/redirect.html#)
@@ -20,6 +19,7 @@
 [repobase](https://repobase.net/jamesfengcao/uweb/raw/master/redirect.html#)
 [disroot](https://git.disroot.org/torappinfo/uweb/raw/branch/master/redirect.html#)
 [drgnz](https://git.drgnz.club/jamesfengcao/uweb/raw/master/redirect.html#)
+[gg](https://git.gay/jamesfengcao/uweb/raw/branch/master/redirect.html#)
 
 #### Mirrors (for all versions)
 <span>
@@ -41,12 +41,15 @@
 <a href="i:ch%253cmeta:%253e:https://bbs.archlinux.org/viewtopic.php?id=129973">arch</a>
 <a href="i:ch%253cmeta:%253e:https://www.cnblogs.com/uweb/p/19186230">cnblogs</a>
 <a href="i:ch%253cmeta:%253e:https://registry.npmmirror.com/ebrowser/latest">npm</a>
+<a href="i:ch%253cmeta:%253e:https://www.douban.com/group/topic/335836878/?_spm_id=Mjc5ODU0MDcy">dou</a>
 <a href="i:ch%20%253cmeta:%253e:https://www.pdawiki.com/forum/forum.php?mod=viewthread&tid=32981&_dsign=5a39f06a">pdawiki</a>
 <a href="i:ch%253cmeta:%253e:https://xycq.org.cn/forum/thread-310888-1-1.html">xycq</a>
 <a href="i:ch%26lt;:%26gt;:https://snippets.cacher.io/snippet/aee497272c19811ee919">cacher</a>
 <a href="i:ch%253cmeta:%253e:https://unpkg.com/ebrowser/README.md">unpkg</a>
 <a href="i:ch%3d..==:=:https://docs.qq.com/doc/DTXVrTk1pa21hdUZn">qq</a>
+<a href="i:ch%3d..==:=:https://bbs.4399.cn/m/thread-tid-54912897">4399</a>
 <a href="i:ch%21===!:=:https://my.feishu.cn/wiki/MIH7wAcU9i1k7hkbdtJcVso4nqh">feishu</a>
+<a href="i:ch=..==:=:https://www.codecopy.cn/post/4lhkao">cc</a>
 <a href="i:ch!===!:=:https://www.4d4y.com/forum/viewthread.php?tid=3403454">4d4y</a>
 <a href="i:ch!===!:=:https://tieba.baidu.com/p/9997730777">tieba</a>
 <a href="i:ch::https://git.disroot.org/torappinfo/uweb/raw/branch/master/zh/url.md">dis</a>

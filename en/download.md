@@ -30,7 +30,11 @@
 
 [opendrive](https://od.lk/fl/MF81MDc1Mzg1M192ejN6Sg)
 
+[mcbebbs](https://pan.mcbebbs.cn/s/9OYur)
+
 [baidu](https://pan.baidu.com/s/17coQj6DCHqghMMNJUyjgrA#list/path=%2Fuweb)
+
+[gitcode](https://gitcode.com/uweb/uweb/releases/v1)
 
 [gitlink](https://www.gitlink.org.cn/jamesfengcao/uweb/releases)
 
