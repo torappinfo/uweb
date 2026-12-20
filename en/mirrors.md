@@ -21,6 +21,7 @@
 [disroot](https://git.disroot.org/torappinfo/uweb/raw/branch/master/redirect.html#)
 [drgnz](https://git.drgnz.club/jamesfengcao/uweb/raw/master/redirect.html#)
 [gg](https://git.gay/jamesfengcao/uweb/raw/branch/master/redirect.html#)
+[atomgit](https://raw.atomgit.com/uweb/uweb/raw/master/redirect.html#)
 
 #### Mirrors (for all versions)
 <span>
@@ -64,6 +65,7 @@
 [bitbucket](https://bitbucket.org/uweb/uweb.bitbucket.io)
 [codeberg](https://codeberg.org/uweb/pages)
 [gitee](https://gitee.com/jamesfengcao/uweb)
+[cnb](https://cnb.cool/uweb-browser/uweb)
 [gitlink](https://www.gitlink.org.cn/jamesfengcao/uweb)
 [gitgud](https://gitgud.io/jamesfengcao/uweb)
 [disroot](https://git.disroot.org/torappinfo/uweb)
