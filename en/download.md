@@ -1,3 +1,9 @@
+---
+title: Download uweb browser
+date: 2022-09-16
+---
+[Galaxy.Store](https://galaxystore.samsung.com/detail/info.torapp.uweb)
+
 [github](https://github.com/torappinfo/uweb/releases/tag/v1)
 
 [sourceforge](https://sourceforge.net/projects/uwebbrowser/files/v1/)
@@ -41,3 +47,11 @@
 [gitlink](https://www.gitlink.org.cn/jamesfengcao/uweb/releases)
 
 [蓝奏](https://pan.lanzouu.com/b0qpxnob)
+
+#### <a id="log">Change logs<a>
+1175: Enhance "i:ch" for url redirection
+1166: site jail support with i:0w1:
+1149: siteextra/[domain.sanitizer] to support web page sanitizing
+1144: novel reader support for remote large text/html files (could be .gz, .br, .zst compressed)
+      enhance url services to support %u, %t
+1104: support command context submenus (image.link, download.link & context.link).

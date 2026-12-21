@@ -48,6 +48,7 @@
 <a href="i:ch%253cmeta:%253e:https://xycq.org.cn/forum/thread-310888-1-1.html">xycq</a>
 <a href="i:ch%26lt;:%26gt;:https://snippets.cacher.io/snippet/aee497272c19811ee919">cacher</a>
 <a href="i:ch%253cmeta:%253e:https://unpkg.com/ebrowser/README.md">unpkg</a>
+<a href="i:ch%3d..==:=:Referer;https://bbs.wuyou.net:https://bbs.wuyou.net/forum.php?mod=viewthread&tid=40124">wuyou</a>
 <a href="i:ch%3d..==:=:https://docs.qq.com/doc/DTXVrTk1pa21hdUZn">qq</a>
 <a href="i:ch%3d..==:=:https://bbs.4399.cn/m/thread-tid-54912897">4399</a>
 <a href="i:ch%21===!:=:https://my.feishu.cn/wiki/MIH7wAcU9i1k7hkbdtJcVso4nqh">feishu</a>
