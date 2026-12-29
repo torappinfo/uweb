@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Mon, 28 Dec 2026 19:57:22 +0800</lastBuildDate>
+			<lastBuildDate>Tue, 29 Dec 2026 19:09:37 +0800</lastBuildDate>
 		
 			<atom:link href="https://jamesfengcao.gitlab.io/uweb/zh/_posts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>网站防失联大杀器</title>
+				<link>https://jamesfengcao.gitlab.io/uweb/zh/reachable/</link>
+				<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://jamesfengcao.gitlab.io/uweb/zh/reachable/</guid>
+				<description>&lt;p&gt;超微浏览器可以将任意永久链接作为中转重定向到真正的目标网址。内容拥有者甚至无需永久链接控制权，只需永久链接部分内容的修改权或者评论权限就可修改重定向的目标网址。这样你的网站就不会因为域名过期等原因而失联。&lt;br&gt;&#xA;具体可参看“&lt;a href=&#34;../en/mirrors/index.html#&#34;&gt;超微浏览器专用镜像&lt;/a&gt;”，比如使用超微浏览器访问以下网址可重定向到官网：&lt;br&gt;&#xA;i:ch%253cmeta:%253e:bbs.archlinux.org/viewtopic.php?id=129973&lt;/p&gt;&#xA;&lt;p&gt;内容创作者可公布多个类似链接作为永久链接；访问者或用超微浏览器书签保存后访问，亦可人工访问获得最终目标网址。内容创作者维护永久链接部分内容以保证正确指向内容网址。内容网址随时可变永不失联。&lt;/p&gt;&#xA;&lt;p&gt;详细解释：&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&amp;quot;i:ch&amp;quot;开头的网址为超微浏览器特殊网址，其含意为访问以&amp;quot;:&amp;quot;分割的最后一段网址， 比如&amp;quot;bbs.archlinux.org/viewtopic.php?id=129973&amp;quot;。&lt;/li&gt;&#xA;&lt;li&gt;从上述访问所得内容中截取有效部分，比如&amp;quot;%3cmeta&amp;quot;与&amp;quot;%3e&amp;quot;中间的字符串。根据字符串内容，作为域名，网址或者html文件内容重定向到新的网站。&lt;/li&gt;&#xA;&lt;li&gt;&amp;quot;i:ch&amp;quot;后面第一个字母如果不是&amp;quot;%&amp;quot;, 超微浏览器会延缓加载，允许第三部分的永久链接加入访问保护等动态防护手段。&lt;/li&gt;&#xA;&lt;li&gt;更多示例可参看&lt;a href=&#34;../en/mirrors/index.html#&#34;&gt;超微浏览器专用镜像&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;如果目标网址失效，可至永久链接做适当修改。&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;优点：&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&amp;quot;i:ch&amp;quot;链接本身可不被论坛等发布页面识别为链接。&lt;/li&gt;&#xA;&lt;li&gt;永久论坛链接的有效内容可非常简短，比如&amp;quot;.=uweb.surge.sh=&amp;quot;, 嵌入评论十分自然。&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
 			<item>
 				<title>常用语及输入法辅佐</title>
 				<link>https://jamesfengcao.gitlab.io/uweb/zh/input/</link>

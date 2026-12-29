@@ -20,7 +20,7 @@ log: |
 
 <a href="i:00直答:https://zhida.zhihu.com/search?q=">直答:https://zhida.zhihu.com/search?q=</a>
 
-<a href="i:00文心:https://wenxin.baidu.com/search?word=">文心:https://wenxin.baidu.com/search?word=</a>
+<a href="i:00百度ai:https://chat.baidu.com/search?word=">百度ai:https://chat.baidu.com/search?word=</a>
 
 <a href="i:00纳米:https://n.cn/search/?src=ec_vivo_1002&q=">纳米:https://n.cn/search/?src=ec_vivo_1002&q=</a>
 
