@@ -13,7 +13,7 @@
   "yd":"https://yandex.com/search/?text=%s",
   "ima":"i:0/js/uweb2edit.js:https://ima.qq.com/chat?uweb=%3Cp%3E%s%3C/p%3E",
   "dbc":"i:0/js/uwebset.js:https://ai.dangbei.com/chat?euweb=%3Cdiv%20data-slate-node=element%3E%3Cspan%20data-slate-node=text%3E%3Cspan%20data-slate-leaf=true%3E%3Cspan%20data-slate-string=true%3E%s%3C/span%3E%3C/span%3E%3C/span%3E%3C/div%3E%0D",
-  "wx":"i:0/js/uwebset.js:https://wenxin.baidu.com/search?word=%s",
+  "wx":"https://chat.baidu.com/search?word=%s",
   "sf":"i:0/js/uwebset.js:https://studio.stepfun.ai/playground?uweb=%s%0D",
   "cv":"https://crowdview.ai/search?q=%s",
   "fs":"https://forumscout.app/search?q=%s",
