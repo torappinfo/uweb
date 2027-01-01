@@ -13,13 +13,10 @@
 [dagshub](https://dagshub.com/torappinfo/uweb/raw/master/redirect.html#)
 [gitgud](https://gitgud.io/jamesfengcao/uweb/-/raw/master/redirect.html#)
 [gitnet](https://gitnet.fr/jamesfengcao/uweb/raw/branch/master/redirect.html#)
-[cryto](https://git.cryto.net/jamesfengcao/uweb/raw/branch/master/redirect.html#)
 [antopie](https://code.antopie.org/jamesfengcao/uweb/raw/branch/master/redirect.html#)
 [lava](https://lavaforge.org/jamesfengcao/uweb/raw/master/redirect.html#)
 [sij](https://sij.ai/jamesfengcao/uweb/raw/master/redirect.html#)
-[repobase](https://repobase.net/jamesfengcao/uweb/raw/master/redirect.html#)
 [disroot](https://git.disroot.org/torappinfo/uweb/raw/branch/master/redirect.html#)
-[drgnz](https://git.drgnz.club/jamesfengcao/uweb/raw/master/redirect.html#)
 [gg](https://git.gay/jamesfengcao/uweb/raw/branch/master/redirect.html#)
 [atomgit](https://raw.atomgit.com/uweb/uweb/raw/master/redirect.html#)
 
@@ -49,6 +46,7 @@
 <a href="i:ch%26lt;:%26gt;:https://snippets.cacher.io/snippet/aee497272c19811ee919">cacher</a>
 <a href="i:ch%253cmeta:%253e:https://unpkg.com/ebrowser/README.md">unpkg</a>
 <a href="i:ch%3d..==:=:Referer;https://bbs.wuyou.net:https://bbs.wuyou.net/forum.php?mod=viewthread&tid=40124">wuyou</a>
+<a href="i:ch%3d:=:https://mantledb.sh/v2/uweb/url">mantle</a>
 <a href="i:ch%3d..==:=:https://docs.qq.com/doc/DTXVrTk1pa21hdUZn">qq</a>
 <a href="i:ch%3d..==:=:https://bbs.4399.cn/m/thread-tid-54912897">4399</a>
 <a href="i:ch%21===!:=:https://my.feishu.cn/wiki/MIH7wAcU9i1k7hkbdtJcVso4nqh">feishu</a>
